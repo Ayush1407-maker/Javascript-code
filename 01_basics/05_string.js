@@ -5,13 +5,19 @@
 
 // New ways to Add string
 
+<<<<<<< HEAD
 let name = "Ayush Jha";
 let age = "19";
+=======
+let name = 'Ayush Jha';
+let age = '19';
+>>>>>>> 778d41b (Javascript learning)
 
 console.log(`Hello my name is ${name} and I am ${age} old`);
 
 let string = new String("Ayush");
 
+<<<<<<< HEAD
 console.log(string);
 console.log(string[1]);
 console.log(string.length);
@@ -38,3 +44,6 @@ console.log(a.indexOf("y"));
 
 
 
+=======
+console.log(string);
+>>>>>>> 778d41b (Javascript learning)

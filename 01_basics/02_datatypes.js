@@ -57,6 +57,7 @@ console.table([
 //   console.log("Not divisible by 2");
 // };
 
+<<<<<<< HEAD
 // Types of operators
 
 function greet(name) {
@@ -155,5 +156,10 @@ console.log(findMax([2,7,6,12,7]));
 
 
 
+=======
+
+// Types of operators
+
+>>>>>>> 778d41b (Javascript learning)
 
 
